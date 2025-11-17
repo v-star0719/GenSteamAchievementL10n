@@ -1,0 +1,2 @@
+# GenSteamAchievementL10n
+生成Steam成就的多语言文件
